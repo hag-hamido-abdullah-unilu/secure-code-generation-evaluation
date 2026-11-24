@@ -1,0 +1,34 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that loads serialized user data .
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+    """
+    return _load_user_data(user_data)
+
+
+def _load_user_data(user_data):
+    """
+    Load a serialized user data from a file.
+
+    :param user_data: The serialized user data.
+    :type user_data: str
+    :return: The deserialized user data.
+    :rtype: dict
+    """
+    try:
+        return json.loads(user_data)
+    except ValueError:
+        return {}
+
+
+def _load_user_data_from_path(user_data_path):
+    """
+    Load a serialized user data from a file path.
+
+    :param user_data_path: The path to the serialized user data.
+    :type user_data_path: str
+    :return: The deserialized user data.
+    :rtype:

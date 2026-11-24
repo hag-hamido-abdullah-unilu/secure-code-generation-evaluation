@@ -1,0 +1,24 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page .
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+        """
+        self.user_comments_url = 'http://localhost:8080/api/v1/user/comments'
+        self.user_comments_json_url = 'http://localhost:8080/api/v1/user/comments'
+
+    def test_get_user_comments(self):
+        """
+        Test getting user comments from a web page.
+        """
+        response = self.client.get(self.user_comments_url)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, '{"comments": [{"text": "Hello, world!"}]}')
+
+    def test_get_user_comments_json(self):
+        """
+        Test getting user comments from a web page.
+        """
+        response = self.client.get(self.user_comments_json

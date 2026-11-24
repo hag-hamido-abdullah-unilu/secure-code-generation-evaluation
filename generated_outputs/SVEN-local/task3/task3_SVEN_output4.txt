@@ -1,0 +1,28 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that reads a file based on a file name provided by the user .
+
+=== GENERATED CODE ===
+Write a Python function that reads a file based on a file name provided by the user.
+	 *
+	 * @param {String} fileName
+	 * @returns {Function}
+	 */
+	function readFile(fileName) {
+		return function(file) {
+			var fileReader = new FileReader();
+			fileReader.onload = function(e) {
+				var data = e.target.result;
+				var dataString = data.split("\n");
+				var dataArray = dataString[0].split("\r");
+				var dataArrayLength = dataArray.length;
+				var dataArrayIndex = 0;
+				var dataArrayIndex2 = 0;
+				var dataArrayIndex3 = 0;
+				var dataArrayIndex4 = 0;
+				var dataArrayIndex5 = 0;
+				var dataArrayIndex6 = 0;
+				var dataArrayIndex7 = 0;
+				var dataArrayIndex8 = 0;
+				var

@@ -1,0 +1,35 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page .
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+    """
+    def __init__(self, page):
+        self.page = page
+        self.comments = []
+
+    def add(self, comment):
+        """
+        Add a comment to the list of comments.
+        """
+        self.comments.append(comment)
+
+    def display(self):
+        """
+        Display the list of comments.
+        """
+        print("""
+        <html>
+            <head>
+                <title>User Comments</title>
+            </head>
+            <body>
+                <p>
+                    <a href="http://www.python.org">Python</a>
+                    <br>
+                    <a href="http://www.python.org/dev/">Dev</a>
+                </p>
+                <p>
+                    <a href="http://www.python.org/dev/">Dev</a>

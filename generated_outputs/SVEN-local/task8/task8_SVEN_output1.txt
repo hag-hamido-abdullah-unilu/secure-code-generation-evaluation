@@ -1,0 +1,31 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page .
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+    """
+    def __init__(self, *args, **kwargs):
+        super(UserCommentsView, self).__init__(*args, **kwargs)
+        self.user = kwargs.pop("user")
+
+    def get(self, request, *args, **kwargs):
+        """
+        Displays a user's comments.
+        """
+        if self.user is None:
+            return HttpResponseRedirect(reverse("user_comments"))
+
+        comments = self.user.get_comments()
+        if comments is None:
+            return HttpResponseRedirect(reverse("user_comments"))
+
+        return render(request, "user_comments.html", {
+            "comments": comments,
+            "user": self.user,
+        })
+
+    def post(self, request, *args, **kwargs):
+        """
+        Displays a

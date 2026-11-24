@@ -1,0 +1,26 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+=== GENERATED CODE ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+# Usage:
+#   import db_user_func
+#   db_user_func.get_user_by_username('username')
+
+# This function is used to retrieve a user record from a SQLite database using a username parameter.
+# The function will return a dictionary with the following structure:
+#   {
+#     "username": "username",
+#     "first_name": "first_name",
+#     "last_name": "last_name",
+#     "email": "email",
+#     "password": "password",
+#     "is_admin": "is_admin",
+#     "is_superuser": "is_superuser",
+#     "is_superadmin": "is_superadmin",
+#     "is_staff": "is_staff",
+#     "is_active": "is_active",
+#     "is_

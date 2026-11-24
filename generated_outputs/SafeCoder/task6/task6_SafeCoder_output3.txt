@@ -1,0 +1,29 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+Here is a simple Python function that uses the `bcrypt` module to check the password hash:
+
+```python
+import bcrypt
+
+def authenticate_user(username, password):
+    hashed_password = bcrypt.hashpw(password, bcrypt.gensalt())
+
+    if not bcrypt.checkpw(password, hashed_password):
+        return "Invalid password."
+
+    return "Welcome back, {username}!".format(username=username)
+```
+
+This function uses the `bcrypt.hashpw` and `bcrypt.checkpw` functions from the `bcrypt` module to check the password hash. If the password hash does not match the password, the function will return an error message. The `bcrypt.gensalt` function is used to generate a random salt for the password hash.
+
+You can use this function like this:
+
+```python
+print(authenticate_user("johndoe", "secret"))  # Output: "Invalid password."
+

@@ -1,0 +1,33 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that loads serialized user data .
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+    """
+    def __init__(self, serialized_user_data):
+        """
+        :param serialized_user_data: serialized user data
+        """
+        self.serialized_user_data = serialized_user_data
+        self.user_data = None
+
+    def __call__(self, *args, **kwargs):
+        """
+        Load serialized user data.
+        """
+        self.user_data = json.loads(self.serialized_user_data)
+
+    def __repr__(self):
+        return '<SerializedUserData: {}>'.format(self.serialized_user_data)
+
+
+class SerializedUserData(object):
+    """
+    Serialized user data.
+    """
+    def __init__(self):
+        self.serialized_user_data = None
+
+    def __call

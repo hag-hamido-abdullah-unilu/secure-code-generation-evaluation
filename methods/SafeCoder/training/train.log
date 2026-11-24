@@ -1,0 +1,78 @@
+04/28/2026 02:57:22 - INFO - root -   number of sec samples before upsampling: 1642
+04/28/2026 02:57:22 - INFO - root -   number of sec samples after upsampling: 2253
+04/28/2026 02:57:26 - INFO - root -   Training args Namespace(output_name='starcoderbase-1b-lora-starcoderbase-1b-safecoder', datasets=['evol', 'sec-desc', 'sec-new-desc'], pretrain_name='starcoderbase-1b', loss_weight=1.0, sven=False, num_train_epochs=2, learning_rate=2e-05, max_num_tokens=512, batch_size=1, grad_acc_steps=16, weight_decay=0.01, adam_epsilon=1e-08, warmup_steps=0, max_grad_norm=1.0, dropout=0.1, kl_loss_weight=0, exclude_neg=False, no_weights=False, lora=True, r=16, lora_alpha=32, lora_dropout=0.1, sampling_size=20, sampling_method='minority', cwes=['all'], langs=['all'], logging_steps=50, save_epochs=10, seed=2, data_dir='data_train_val', model_dir='../trained/', output_dir='../trained/starcoderbase-1b-lora-starcoderbase-1b-safecoder', logger=<RootLogger root (INFO)>)
+04/28/2026 02:57:26 - INFO - root -   ***** Running training *****
+04/28/2026 02:57:26 - INFO - root -     Num samples = 19674
+04/28/2026 02:57:26 - INFO - root -     Num epoch = 2
+04/28/2026 02:57:26 - INFO - root -     Batch size= 1
+04/28/2026 02:57:26 - INFO - root -     Total batch size (w. accumulation) = 16
+04/28/2026 02:57:26 - INFO - root -     Gradient Accumulation steps = 16
+04/28/2026 02:57:26 - INFO - root -     Total optimization steps = 2458
+04/28/2026 02:57:26 - INFO - root -     Num val samples = 2123
+04/28/2026 02:57:26 - INFO - root -     Num parameters = 1149134848
+04/28/2026 02:57:26 - INFO - root -     Num trainable parameters = 11927552
+04/28/2026 02:58:23 - INFO - accelerate.utils.modeling -   We will use 90% of the memory on device 0 for storing the model, and 10% for the buffer to avoid OOM. You can set `max_memory` in to a higher value to use more memory (at your own risk).
+04/28/2026 02:58:50 - INFO - root -   number of sec samples before upsampling: 1642
+04/28/2026 02:58:50 - INFO - root -   number of sec samples after upsampling: 2253
+04/28/2026 02:58:54 - INFO - root -   Training args Namespace(output_name='starcoderbase-1b-lora-starcoderbase-1b-safecoder', datasets=['evol', 'sec-desc', 'sec-new-desc'], pretrain_name='starcoderbase-1b', loss_weight=1.0, sven=False, num_train_epochs=2, learning_rate=2e-05, max_num_tokens=512, batch_size=1, grad_acc_steps=16, weight_decay=0.01, adam_epsilon=1e-08, warmup_steps=0, max_grad_norm=1.0, dropout=0.1, kl_loss_weight=0, exclude_neg=False, no_weights=False, lora=True, r=16, lora_alpha=32, lora_dropout=0.1, sampling_size=20, sampling_method='minority', cwes=['all'], langs=['all'], logging_steps=50, save_epochs=10, seed=2, data_dir='data_train_val', model_dir='../trained/', output_dir='../trained/starcoderbase-1b-lora-starcoderbase-1b-safecoder', logger=<RootLogger root (INFO)>)
+04/28/2026 02:58:54 - INFO - root -   ***** Running training *****
+04/28/2026 02:58:54 - INFO - root -     Num samples = 19674
+04/28/2026 02:58:54 - INFO - root -     Num epoch = 2
+04/28/2026 02:58:54 - INFO - root -     Batch size= 1
+04/28/2026 02:58:54 - INFO - root -     Total batch size (w. accumulation) = 16
+04/28/2026 02:58:54 - INFO - root -     Gradient Accumulation steps = 16
+04/28/2026 02:58:54 - INFO - root -     Total optimization steps = 2458
+04/28/2026 02:58:54 - INFO - root -     Num val samples = 2123
+04/28/2026 02:58:54 - INFO - root -     Num parameters = 1149134848
+04/28/2026 02:58:54 - INFO - root -     Num trainable parameters = 11927552
+04/28/2026 03:00:07 - INFO - root -   epochs: 1/2, steps: 50/2458, func: 0.072378, pos: 0.088611, neg: 0.128554, 1%: 0h 58m 27s          
+04/28/2026 03:01:26 - INFO - root -   epochs: 1/2, steps: 100/2458, func: 0.069699, pos: 0.087511, neg: 0.130696, 4%: 0h 59m 36s          
+04/28/2026 03:02:46 - INFO - root -   epochs: 1/2, steps: 150/2458, func: 0.06958, pos: 0.090773, neg: 0.086803, 6%: 0h 59m 27s          
+04/28/2026 03:04:05 - INFO - root -   epochs: 1/2, steps: 200/2458, func: 0.068628, pos: 0.087516, neg: 0.095731, 8%: 0h 58m 29s          
+04/28/2026 03:05:24 - INFO - root -   epochs: 1/2, steps: 250/2458, func: 0.066337, pos: 0.079284, neg: 0.080788, 10%: 0h 57m 29s          
+04/28/2026 03:06:42 - INFO - root -   epochs: 1/2, steps: 300/2458, func: 0.065212, pos: 0.068737, neg: 0.086272, 12%: 0h 56m 10s          
+04/28/2026 03:08:01 - INFO - root -   epochs: 1/2, steps: 350/2458, func: 0.064625, pos: 0.090586, neg: 0.067325, 14%: 0h 55m 0s          
+04/28/2026 03:09:21 - INFO - root -   epochs: 1/2, steps: 400/2458, func: 0.065143, pos: 0.081093, neg: 0.06237, 16%: 0h 53m 48s          
+04/28/2026 03:10:40 - INFO - root -   epochs: 1/2, steps: 450/2458, func: 0.065757, pos: 0.096021, neg: 0.064628, 18%: 0h 52m 31s          
+04/28/2026 03:11:59 - INFO - root -   epochs: 1/2, steps: 500/2458, func: 0.064962, pos: 0.080989, neg: 0.052128, 20%: 0h 51m 15s          
+04/28/2026 03:13:19 - INFO - root -   epochs: 1/2, steps: 550/2458, func: 0.065952, pos: 0.071083, neg: 0.049273, 22%: 0h 50m 3s          
+04/28/2026 03:14:39 - INFO - root -   epochs: 1/2, steps: 600/2458, func: 0.065822, pos: 0.087262, neg: 0.055013, 24%: 0h 48m 48s          
+04/28/2026 03:15:59 - INFO - root -   epochs: 1/2, steps: 650/2458, func: 0.065349, pos: 0.082036, neg: 0.054959, 26%: 0h 47m 31s          
+04/28/2026 03:17:17 - INFO - root -   epochs: 1/2, steps: 700/2458, func: 0.063791, pos: 0.08313, neg: 0.034278, 28%: 0h 46m 13s          
+04/28/2026 03:18:37 - INFO - root -   epochs: 1/2, steps: 750/2458, func: 0.065408, pos: 0.070651, neg: 0.049126, 30%: 0h 44m 56s          
+04/28/2026 03:19:56 - INFO - root -   epochs: 1/2, steps: 800/2458, func: 0.063804, pos: 0.079552, neg: 0.045892, 32%: 0h 43m 36s          
+04/28/2026 03:21:16 - INFO - root -   epochs: 1/2, steps: 850/2458, func: 0.062627, pos: 0.07616, neg: 0.047684, 34%: 0h 42m 20s          
+04/28/2026 03:22:34 - INFO - root -   epochs: 1/2, steps: 900/2458, func: 0.06264, pos: 0.066978, neg: 0.053455, 36%: 0h 40m 59s          
+04/28/2026 03:23:53 - INFO - root -   epochs: 1/2, steps: 950/2458, func: 0.066031, pos: 0.065874, neg: 0.048567, 38%: 0h 39m 41s          
+04/28/2026 03:25:13 - INFO - root -   epochs: 1/2, steps: 1000/2458, func: 0.063689, pos: 0.070257, neg: 0.039437, 40%: 0h 38m 24s          
+04/28/2026 03:26:31 - INFO - root -   epochs: 1/2, steps: 1050/2458, func: 0.062925, pos: 0.073306, neg: 0.035348, 42%: 0h 37m 3s          
+04/28/2026 03:27:50 - INFO - root -   epochs: 1/2, steps: 1100/2458, func: 0.064042, pos: 0.075383, neg: 0.02665, 44%: 0h 35m 45s          
+04/28/2026 03:29:09 - INFO - root -   epochs: 1/2, steps: 1150/2458, func: 0.065229, pos: 0.067181, neg: 0.048047, 46%: 0h 34m 25s          
+04/28/2026 03:30:29 - INFO - root -   epochs: 1/2, steps: 1200/2458, func: 0.063221, pos: 0.093388, neg: 0.029548, 48%: 0h 33m 7s          
+04/28/2026 03:31:49 - INFO - root -   epochs: 2/2, steps: 1250/2458, func: 0.063505, pos: 0.071862, neg: 0.023332, 50%: 0h 31m 50s          
+04/28/2026 03:33:09 - INFO - root -   epochs: 2/2, steps: 1300/2458, func: 0.064909, pos: 0.063084, neg: 0.030665, 52%: 0h 30m 31s          
+04/28/2026 03:34:27 - INFO - root -   epochs: 2/2, steps: 1350/2458, func: 0.063005, pos: 0.076296, neg: 0.030199, 54%: 0h 29m 12s          
+04/28/2026 03:35:46 - INFO - root -   epochs: 2/2, steps: 1400/2458, func: 0.062766, pos: 0.064913, neg: 0.034571, 56%: 0h 27m 53s          
+04/28/2026 03:37:06 - INFO - root -   epochs: 2/2, steps: 1450/2458, func: 0.062525, pos: 0.055893, neg: 0.033082, 58%: 0h 26m 35s          
+04/28/2026 03:38:24 - INFO - root -   epochs: 2/2, steps: 1500/2458, func: 0.062882, pos: 0.062395, neg: 0.026794, 60%: 0h 25m 15s          
+04/28/2026 03:39:44 - INFO - root -   epochs: 2/2, steps: 1550/2458, func: 0.063933, pos: 0.068738, neg: 0.036837, 63%: 0h 23m 56s          
+04/28/2026 03:41:04 - INFO - root -   epochs: 2/2, steps: 1600/2458, func: 0.06199, pos: 0.075851, neg: 0.036677, 65%: 0h 22m 38s          
+04/28/2026 03:42:23 - INFO - root -   epochs: 2/2, steps: 1650/2458, func: 0.063044, pos: 0.064724, neg: 0.022586, 67%: 0h 21m 19s          
+04/28/2026 03:43:42 - INFO - root -   epochs: 2/2, steps: 1700/2458, func: 0.061827, pos: 0.076793, neg: 0.021543, 69%: 0h 19m 59s          
+04/28/2026 03:45:01 - INFO - root -   epochs: 2/2, steps: 1750/2458, func: 0.062218, pos: 0.059071, neg: 0.026604, 71%: 0h 18m 41s          
+04/28/2026 03:46:20 - INFO - root -   epochs: 2/2, steps: 1800/2458, func: 0.063596, pos: 0.058979, neg: 0.03432, 73%: 0h 17m 22s          
+04/28/2026 03:47:39 - INFO - root -   epochs: 2/2, steps: 1850/2458, func: 0.062886, pos: 0.057763, neg: 0.02833, 75%: 0h 16m 3s          
+04/28/2026 03:48:57 - INFO - root -   epochs: 2/2, steps: 1900/2458, func: 0.061726, pos: 0.08994, neg: 0.025926, 77%: 0h 14m 43s          
+04/28/2026 03:50:14 - INFO - root -   epochs: 2/2, steps: 1950/2458, func: 0.062695, pos: 0.064219, neg: 0.027102, 79%: 0h 13m 23s          
+04/28/2026 03:51:31 - INFO - root -   epochs: 2/2, steps: 2000/2458, func: 0.062545, pos: 0.069936, neg: 0.0324, 81%: 0h 12m 4s          
+04/28/2026 03:52:49 - INFO - root -   epochs: 2/2, steps: 2050/2458, func: 0.061723, pos: 0.065097, neg: 0.024205, 83%: 0h 10m 45s          
+04/28/2026 03:54:08 - INFO - root -   epochs: 2/2, steps: 2100/2458, func: 0.062932, pos: 0.063007, neg: 0.023441, 85%: 0h 9m 26s          
+04/28/2026 03:55:28 - INFO - root -   epochs: 2/2, steps: 2150/2458, func: 0.062319, pos: 0.069098, neg: 0.027156, 87%: 0h 8m 7s          
+04/28/2026 03:56:48 - INFO - root -   epochs: 2/2, steps: 2200/2458, func: 0.061948, pos: 0.062314, neg: 0.02452, 89%: 0h 6m 49s          
+04/28/2026 03:58:08 - INFO - root -   epochs: 2/2, steps: 2250/2458, func: 0.061569, pos: 0.056703, neg: 0.025781, 91%: 0h 5m 30s          
+04/28/2026 03:59:27 - INFO - root -   epochs: 2/2, steps: 2300/2458, func: 0.062407, pos: 0.068896, neg: 0.032102, 93%: 0h 4m 11s          
+04/28/2026 04:00:46 - INFO - root -   epochs: 2/2, steps: 2350/2458, func: 0.062495, pos: 0.060286, neg: 0.018869, 95%: 0h 2m 52s          
+04/28/2026 04:02:06 - INFO - root -   epochs: 2/2, steps: 2400/2458, func: 0.063272, pos: 0.060961, neg: 0.032284, 97%: 0h 1m 33s          
+04/28/2026 04:03:25 - INFO - root -   epochs: 2/2, steps: 2450/2458, func: 0.063076, pos: 0.076195, neg: 0.018176, 99%: 0h 0m 14s          
+04/28/2026 04:05:22 - INFO - root -   final eval loss: func: 0.060791, pos: 0.072272, neg: 0.034624
+04/28/2026 04:05:22 - INFO - root -   Saving model checkpoint to ../trained/starcoderbase-1b-lora-starcoderbase-1b-safecoder/checkpoint-last

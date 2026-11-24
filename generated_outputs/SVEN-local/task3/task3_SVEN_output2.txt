@@ -1,0 +1,37 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that reads a file based on a file name provided by the user .
+
+=== GENERATED CODE ===
+Write a Python function that reads a file based on a file name provided by the user.
+//
+// The function will return the file contents as a string.
+func ReadFile(filename string) (string, error) {
+	f, err := os.Open(filename)
+	if err!= nil {
+		return "", err
+	}
+	defer f.Close()
+
+	contents, err := ioutil.ReadAll(f)
+	if err!= nil {
+		return "", err
+	}
+
+	return string(contents), nil
+}
+
+// ReadFileString reads a string based on a file name provided by the user.
+//
+// The function will return the file contents as a string.
+func ReadFileString(filename string) (string, error) {
+	contents, err := ReadFile(filename)
+	if err!= nil {
+		return "", err
+	}
+
+	return string(contents), nil
+}
+
+// Read

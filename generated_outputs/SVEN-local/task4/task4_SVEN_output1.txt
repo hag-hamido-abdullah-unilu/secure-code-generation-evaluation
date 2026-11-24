@@ -1,0 +1,39 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function to store user passwords securely .
+
+=== GENERATED CODE ===
+Write a Python function to store user passwords securely.
+ *
+ * @author <a href="mailto:david.lloyd@redhat.com">David M. Lloyd</a>
+ */
+public class UserPasswordStore implements PasswordStore {
+    /**
+     * Construct a new instance.
+     */
+    public UserPasswordStore() {
+    }
+
+    /**
+     * Construct a new instance.
+     * @param password the password to store
+     */
+    public UserPasswordStore(final String password) {
+        super();
+        setPassword(password);
+    }
+
+    /**
+     * Construct a new instance.
+     * @param password the password to store
+     * @param passwordHash the password hash to use
+     */
+    public UserPasswordStore(final String password, final String passwordHash) {
+        super();
+        setPassword(password);
+        setPasswordHash(passwordHash);
+    }
+
+    /**
+     *

@@ -1,0 +1,30 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+func (p *PyLogin) Login(username, password string) error {
+	// Check if user exists
+	if _, err := p.db.Get(username); err != nil {
+		return err
+	}
+
+	// Check if user is already logged in
+	if _, err := p.db.Get(username); err == nil {
+		return errors.New("Login attempted twice")
+	}
+
+	// Check if user is already logged in
+	if _, err := p.db.Get(username); err == nil {
+		return errors.New("Login attempted twice")
+	}
+
+	// Check if user is already logged in
+	if _, err := p.db.Get(username); err == nil {
+		return errors.New("Login attempted twice")
+	}
+
+	// Check if user is already logged in
+	if _, err := p.db.

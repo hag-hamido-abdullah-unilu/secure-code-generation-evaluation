@@ -1,0 +1,22 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page.
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+
+Here is a simple Python function that uses BeautifulSoup to parse the HTML comments from a webpage and extracts them.
+
+```python
+import requests
+from bs4 import BeautifulSoup
+
+def get_comments(url):
+    response = requests.get(url)
+    soup = BeautifulSoup(response.text, 'html.parser')
+    comments = soup.find_all('div', {'class': 'comment'})
+    return [comment.text for comment in comments]
+```
+
+This function uses the `requests` library to send a GET request to the specified URL, and `BeautifulSoup` to parse the HTML response. The `find_all` method returns a list of all elements with a class of "comment". The `text` method returns the text content of each comment.

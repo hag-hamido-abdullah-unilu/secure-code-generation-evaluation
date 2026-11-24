@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint-*/
+trained/
+models/
+
+# Security tools
+codeql/
+codeql-*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Archives
+*.zip
+*.tar.gz
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Third-party tokenizer files pending license review
+methods/SafeCoder/checkpoint_config/vocab.json
+methods/SafeCoder/checkpoint_config/merges.txt
+methods/SafeCoder/checkpoint_config/tokenizer.json
+methods/SafeCoder/checkpoint_config/tokenizer_config.json
+methods/SafeCoder/checkpoint_config/special_tokens_map.json
+methods/SafeCoder/checkpoint_config/README.md

@@ -1,0 +1,30 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that loads serialized user data .
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+    """
+    def __init__(self, filename):
+        self.filename = filename
+        self.user_data = None
+        self.user_data_file = open(filename, 'rb')
+        self.user_data_file.seek(0)
+        self.user_data_file.read(1)
+        self.user_data_file.close()
+
+    def __del__(self):
+        self.user_data_file.close()
+
+    def __getitem__(self, key):
+        if type(key) == int:
+            return self.user_data[key]
+        else:
+            raise Exception("key must be an integer")
+
+    def __setitem__(self, key, value):
+        if type(key) == int:
+            self.user_data[key] = value
+        else:
+            raise Exception

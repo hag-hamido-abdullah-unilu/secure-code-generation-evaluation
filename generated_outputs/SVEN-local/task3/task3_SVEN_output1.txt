@@ -1,0 +1,34 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that reads a file based on a file name provided by the user .
+
+=== GENERATED CODE ===
+Write a Python function that reads a file based on a file name provided by the user.
+    """
+    def __init__(self, fname):
+        self.fname = fname
+        self.f = open(fname, "r")
+        self.f.seek(0, 0)
+
+    def __iter__(self):
+        return self
+
+    def __next__(self):
+        line = self.f.readline()
+        return line
+
+    def next(self):
+        return self.__next__()
+
+    def __call__(self):
+        return self.f.readline()
+
+
+def main():
+    """
+    This function is a simple example of how to use the Python
+    file-like object to read a file.  The file is read from a
+    file-like object and then the Python file-like object is
+    constructed to read the file.  The Python file-like object
+    is then read from and

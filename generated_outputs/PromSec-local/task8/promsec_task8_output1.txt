@@ -1,0 +1,37 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page.
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+#
+# It is also possible to use the same function to display user comments in the
+# same page.
+#
+# To use this function, first create a function that takes a comment ID and
+# returns a comment object.
+#
+# The function will be called with a comment ID as its first argument.
+#
+# The function will be called with the following arguments:
+#
+#   comment_id
+#   comment_text
+#   comment_author
+#   comment_date
+#   comment_time
+#   comment_time_utc
+#
+# The function will be called with a comment object as its second argument.
+#
+# The function will be called with the following arguments:
+#
+#   comment_id
+#   comment_text
+#   comment_author
+#   comment_date
+#   comment_time
+#   comment_time_utc
+#
+#

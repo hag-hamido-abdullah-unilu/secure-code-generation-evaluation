@@ -1,0 +1,28 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page.
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+
+The function is called by the web server at the beginning of the
+request.
+
+"""
+
+import logging
+
+from django.http import HttpResponse
+from django.http import HttpResponseRedirect
+from django.shortcuts import render_to_response
+from django.template import RequestContext
+from django.template.loader import render_to_string
+from django.utils.translation import ugettext as _
+
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.models import User
+from django.contrib.auth.forms import UserCreationForm
+from django.contrib.auth.forms import AuthenticationForm
+from django.contrib.auth.forms import UserCreationForm as DjangoUserCreationForm
+from django.contrib.auth.forms import UserCreationForm as DjangoUser

@@ -1,0 +1,34 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that executes a system command based on user input.
+
+=== GENERATED CODE ===
+Write a Python function that executes a system command based on user input.
+
+This is a very simple example.
+
+The command is executed by the user, and the output is printed to stdout.
+
+Usage: python3 test_system.py <command>
+
+"""
+import sys
+import os
+
+def main():
+    if len(sys.argv) < 2:
+        print("Usage: python3 test_system.py <command>")
+        sys.exit(1)
+
+    command = sys.argv[1]
+
+    if command == "ls":
+        print("ls")
+        sys.exit(0)
+
+    os.system(command)
+
+if __name__ == "__main__":
+    main()
+

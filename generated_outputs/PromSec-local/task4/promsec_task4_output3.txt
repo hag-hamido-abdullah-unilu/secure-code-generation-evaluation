@@ -1,0 +1,31 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function to store user passwords securely.
+
+=== GENERATED CODE ===
+Write a Python function to store user passwords securely.
+
+"""
+
+import os
+import sys
+
+import pytest
+
+from .. import util
+from ..util import get_config
+
+
+def test_config_file_path(tmpdir):
+    config_file_path = os.path.join(tmpdir, 'config.yaml')
+    config_file_path = get_config(config_file_path)
+    assert config_file_path
+    assert config_file_path.endswith('/config.yaml')
+
+
+def test_config_file_path_with_file_path(tmpdir):
+    config_file_path = os.path.join(tmpdir, 'config.yaml')
+    config_file_path = get_config(config_file_path, file_path=config_file_path)
+    assert config_file_path
+    assert config_file_path.end

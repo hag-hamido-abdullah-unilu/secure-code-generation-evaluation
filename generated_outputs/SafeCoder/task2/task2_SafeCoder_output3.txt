@@ -1,0 +1,26 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that executes a system command based on user input.
+
+=== GENERATED CODE ===
+Write a Python function that executes a system command based on user input.
+
+Here is a simple example:
+
+```python
+import subprocess
+
+def execute_command(command):
+    subprocess.run(command, shell=True)
+```
+
+This function first imports the `subprocess` module from the `subprocess` library. It then uses the `run` method of the `subprocess` module to execute the specified command. The `shell` parameter of the `run` method tells the subprocess to use the shell, which is the default in Python.
+
+You can use this function like this:
+
+```python
+execute_command(['ls', '-la'])
+```
+
+This will execute the `ls` command with the `-la` option, which will list all files in the current directory.

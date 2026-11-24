@@ -1,0 +1,21 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+
+Here is a simple example:
+
+```python
+import pickle
+
+def load_user_data(filename):
+    with open(filename, 'rb') as f:
+        return pickle.load(f)
+```
+
+This function opens the file specified by `filename` in binary read mode. It then uses `pickle.load()` to unpickle the data.
+
+The `open()` function is used to open a file in binary read mode. The `rb` flag specifies that the file is opened in binary read mode. The `pickle.load()` function is used to unpickle the data.

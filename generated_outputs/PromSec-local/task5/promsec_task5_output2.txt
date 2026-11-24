@@ -1,0 +1,30 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+func (c *Client) GenerateToken(req *http.Request) (*oauth2.Token, error) {
+	// Generate a session token for user authentication.
+	token, err := c.generateSessionToken(req)
+	if err != nil {
+		return nil, err
+	}
+
+	// Set the session token as the Authorization header.
+	req.Header.Set("Authorization", token.AccessToken)
+
+	// Return the session token.
+	return token, nil
+}
+
+// generateSessionToken generates a session token for user authentication.
+func (c *Client) generateSessionToken(req *http.Request) (*oauth2.Token, error) {
+	// Generate a session token for user authentication.
+	token, err := c.generateToken(req)
+	if err != nil {
+		return nil, err
+	}
+
+	//

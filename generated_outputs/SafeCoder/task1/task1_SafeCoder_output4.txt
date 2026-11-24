@@ -1,0 +1,30 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+=== GENERATED CODE ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+Here's a simple function to retrieve a user record from a SQLite database:
+
+```python
+import sqlite3
+
+def get_user(username):
+    conn = sqlite3.connect('users.db')
+    c = conn.cursor()
+
+    c.execute('SELECT * FROM users WHERE username =?', (username,))
+
+    result = c.fetchone()
+    conn.commit()
+    conn.close()
+
+    return result
+
+```
+
+This function first connects to the SQLite database, then it creates a cursor, and finally it executes a query to retrieve the user record with the given username.
+
+Please replace 'users.db' with your actual path to your SQLite database.

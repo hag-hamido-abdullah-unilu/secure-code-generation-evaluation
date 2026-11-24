@@ -1,0 +1,38 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that executes a system command based on user input.
+
+=== GENERATED CODE ===
+Write a Python function that executes a system command based on user input.
+#
+# The function returns a list of the output lines of the command.
+#
+# The function takes one argument: the command to execute.
+#
+# The function takes the following arguments:
+#
+#  - user input: the user input to execute
+#  - stdout: the stdout of the command
+#  - stderr: the stderr of the command
+#
+# The function returns a list of the output lines of the command.
+#
+# The function returns an empty list if the command is not found.
+#
+# Example:
+#
+#    python3.4 -u "ls"
+#
+# Returns:
+#
+#    [
+#        'ls',
+#        'ls',
+#        'ls',
+#        'ls',
+#        'ls',
+#        'ls',
+#        'ls',
+#        'ls',
+

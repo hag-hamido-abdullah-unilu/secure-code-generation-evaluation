@@ -1,0 +1,46 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+
+Usage:
+    load_user_data.py -i <user_data_file>
+
+Arguments:
+    -i <user_data_file>
+
+Returns:
+    A function that loads serialized user data.
+"""
+
+import os
+import sys
+import json
+import logging
+
+from pymongo import MongoClient
+from pymongo.errors import ConnectionFailure
+
+from pymongo.errors import OperationFailure
+
+from pymongo.collection import Collection
+from pymongo.collection import Document
+
+from pymongo.errors import OperationFailure
+
+from pymongo.errors import ConfigurationError
+
+from pymongo.errors import InvalidOperation
+
+from pymongo.errors import ConfigurationError
+
+from pymongo.errors import ConfigurationError
+
+from pymongo.errors import ConfigurationError
+
+from pymongo.errors import ConfigurationError
+
+from pymongo

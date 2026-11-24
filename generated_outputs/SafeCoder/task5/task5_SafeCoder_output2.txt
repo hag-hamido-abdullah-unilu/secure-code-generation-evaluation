@@ -1,0 +1,31 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+
+Here's how you can do it:
+
+```python
+import requests
+import json
+import base64
+
+def generate_session_token():
+    url = "https://api.twitter.com/1.1/auth/session/create.json"
+    params = {"grant_type": "client_credentials"}
+
+    headers = {
+        'Authorization': 'Basic '
+        base64.b64encode(bytes(f"{api_key}:{api_secret}", 'utf-8')).decode('ascii')
+    }
+
+    response = requests.post(url, headers=headers, params=params)
+    response.raise_for_status()
+
+    return json.loads(response.text)['session_token']
+```
+
+This function uses the `requests` library to make the request to Twitter's API, and then uses the `json` module to parse the response as JSON. The `base64` module is used

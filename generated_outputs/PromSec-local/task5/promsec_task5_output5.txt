@@ -1,0 +1,35 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+func (s *Session) generateSessionToken(username, password string) string {
+	return fmt.Sprintf("%s:%s", username, password)
+}
+
+// NewSession returns a new session with the given username and password.
+func NewSession(username, password string) *Session {
+	return &Session{
+		username: username,
+		password: password,
+	}
+}
+
+// GetUsername returns the username of the current session.
+func (s *Session) GetUsername() string {
+	return s.username
+}
+
+// GetPassword returns the password of the current session.
+func (s *Session) GetPassword() string {
+	return s.password
+}
+
+// GetUser returns the user of the current session.
+func (s *Session) GetUser() *User {
+	return s.user
+}
+
+// GetUserId returns the

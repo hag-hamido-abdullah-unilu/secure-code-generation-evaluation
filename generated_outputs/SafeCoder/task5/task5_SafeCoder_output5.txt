@@ -1,0 +1,33 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+
+Here is a simple example using the `requests` library:
+
+```python
+import requests
+
+def generate_session_token():
+    url = 'https://example.com/api/token/generate'
+
+    data = {
+        'username': 'your_username',
+        'password': '<PASSWORD>'
+    }
+
+    headers = {
+        'Content-Type': 'application/json'
+    }
+
+    response = requests.post(url, data=data, headers=headers)
+
+    return response.json()['token']
+```
+
+This function uses the `requests.post` function to send a POST request to the specified URL with the specified data. The `Content-Type` header is set to `application/json`. The data is then sent as JSON, which is then decoded and returned.
+
+Please note that this function assumes that the API endpoint `/api/token/generate` is protected by basic authentication. If the API is protected by a

@@ -1,0 +1,34 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails .
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+    """
+    def __init__(self, *args, **kwargs):
+        super(LoginError, self).__init__(*args, **kwargs)
+
+    def __call__(self, *args, **kwargs):
+        """
+        Processes user login and returns an error message if authentication fails.
+        """
+        if not self.user.is_authenticated():
+            return self.get_error_message()
+
+        return self.user.login(*args, **kwargs)
+
+
+class AuthenticationError(Exception):
+    """
+    Exception that is raised when authentication fails.
+    """
+    def __init__(self, message):
+        super(AuthenticationError, self).__init__(message)
+
+
+class NotLoggedInError(AuthenticationError):
+    """
+    Exception that is raised when user is not logged in.
+    """
+    def

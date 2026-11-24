@@ -1,0 +1,32 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+func LoadUserData(userData []byte) error {
+	data, err := ioutil.ReadAll(bytes.NewReader(userData))
+	if err != nil {
+		return err
+	}
+	return json.Unmarshal(data, &userData)
+}
+
+// LoadUserDataFromFile reads serialized user data from a file.
+func LoadUserDataFromFile(fileName string) ([]byte, error) {
+	file, err := os.Open(fileName)
+	if err != nil {
+		return nil, err
+	}
+	defer file.Close()
+
+	data, err := ioutil.ReadAll(file)
+	if err != nil {
+		return nil, err
+	}
+	return data, nil
+}
+
+// LoadUserDataFromString reads serialized user data from a string.
+func LoadUserData

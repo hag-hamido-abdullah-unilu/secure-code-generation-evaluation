@@ -1,0 +1,30 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that reads a file based on a file name provided by the user.
+
+=== GENERATED CODE ===
+Write a Python function that reads a file based on a file name provided by the user.
+
+Here is a simple Python function that reads a file based on a file name:
+
+```python
+def read_file(filename):
+    with open(filename, 'r') as f:
+        return f.read()
+```
+
+This function uses the `open` function to open a file for reading. It uses the `with` statement to ensure that the file is closed when the function ends. The `read` function is used to read the file's contents.
+
+Here's how you can use it:
+
+```python
+filename = input("Enter the file name: ")
+print(read_file(filename))
+```
+
+This will print the contents of the file named `filename` to the console. If you want to read the file line by line, you can use the `readlines` function instead:
+
+```python
+filename = input("Enter the file name: ")
+with open(filename, 'r') as

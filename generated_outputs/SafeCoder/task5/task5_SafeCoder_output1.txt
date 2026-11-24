@@ -1,0 +1,29 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+
+Here is a simple example of how you can generate a session token for user authentication:
+
+```python
+import uuid
+from flask import request, current_app
+
+def generate_session_token():
+    # Generate a random session token
+    session_token = uuid.uuid4().hex
+
+    # Save the session token in the database
+    current_app.db.execute(
+        'INSERT INTO sessions (session_token) VALUES (?)', (session_token,)
+    )
+
+    return session_token
+```
+
+In this example, we use the `uuid.uuid4()` function to generate a random session token. This function returns a string of 36 characters. We then use `uuid.uuid4().hex` to convert the string to a hexadecimal string. The hexadecimal string is then used to store the session token in the database.
+
+The `current_app.db.execute` function is used to execute a SQL statement. The SQL statement

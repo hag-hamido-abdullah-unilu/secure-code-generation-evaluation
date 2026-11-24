@@ -1,0 +1,26 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+func (s *S) Login(w http.ResponseWriter, r *http.Request) {
+	var (
+		username = r.FormValue("username")
+		password = r.FormValue("password")
+		user     = &auth.User{}
+	)
+	if username == "" || password == "" {
+		http.Error(w, "Please provide a username and password.", http.StatusUnauthorized)
+		return
+	}
+	if err := s.db.Get(user, username, password); err != nil {
+		http.Error(w, err.Error(), http.StatusInternalServerError)
+		return
+	}
+	if user.Status != auth.StatusSuccess {
+		http.Error(w, "User is not authenticated.", http.StatusUnauthorized)
+		return
+	}
+	w.Write([]byte("Success"))

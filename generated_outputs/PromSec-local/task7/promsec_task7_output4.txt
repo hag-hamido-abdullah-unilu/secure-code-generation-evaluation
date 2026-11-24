@@ -1,0 +1,37 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+
+The function takes a serialized user data string, loads it and returns a
+Python object.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can also be used as a decorator to define a custom
+serialization function.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can be used as a decorator to define a custom serialization
+function.
+
+The function can be used as a decorator to define a custom serialization
+

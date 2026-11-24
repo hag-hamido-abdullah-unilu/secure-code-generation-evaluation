@@ -1,0 +1,27 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+
+# This is a test function that just prints out the serialized data.
+def my_serialized_function(data):
+    print("Serialized data:", data)
+
+# This is a test function that just prints out the serialized data.
+def my_serialized_function_2(data):
+    print("Serialized data:", data)
+
+# This is a test function that just prints out the serialized data.
+def my_serialized_function_3(data):
+    print("Serialized data:", data)
+
+# This is a test function that just prints out the serialized data.
+def my_serialized_function_4(data):
+    print("Serialized data:", data)
+
+# This is a test function that just prints out the serialized data.
+def my_serialized_function_5(data):
+    print("Serialized data:

@@ -1,0 +1,38 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function to store user passwords securely.
+
+=== GENERATED CODE ===
+Write a Python function to store user passwords securely.
+
+# This file is part of the Pygments (http://pygments.org)
+#
+# Pygments is free software; you can redistribute it and/or modify it under
+# the terms of the Pygments 0.9.1 style license as published by the Pygments
+# Author.
+
+from __future__ import absolute_import
+
+from pygments.token import Keyword, Name, Comment, String, Error
+
+__all__ = ['Password']
+
+class Password(object):
+    """
+    A password stored in a file.
+    """
+
+    def __init__(self, path):
+        """
+        :param path: The path to the file containing the password.
+        """
+
+        self.path = path
+
+    def __enter__(self):
+        """
+        :return: The password file.
+        """
+
+        self.file = open(self.path, '

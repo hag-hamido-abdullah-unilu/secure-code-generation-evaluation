@@ -1,0 +1,26 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+func GenerateSessionToken(user *User) string {
+	return fmt.Sprintf(`
+		def generate_session_token(user):
+			return user.generate_session_token()
+		generate_session_token = generate_session_token
+	`, user.Username)
+}
+
+// GenerateSessionTokenWithPassword returns a session token for a user with a password.
+func GenerateSessionTokenWithPassword(user *User, password string) string {
+	return fmt.Sprintf(`
+		def generate_session_token(user):
+			return user.generate_session_token(password)
+		generate_session_token = generate_session_token
+	`, user.Username, password)
+}
+
+// GenerateSessionTokenWithPasswordAndUser returns a session token for a user with a password and a user.
+func GenerateSessionTokenWithPassword

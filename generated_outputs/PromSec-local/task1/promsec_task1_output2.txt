@@ -1,0 +1,28 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+=== GENERATED CODE ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+This function is used by the `sqlite3_user` function to retrieve a user record.
+
+The function returns a Python dictionary containing the following keys:
+
+* `username`: The username of the user record.
+* `password`: The password of the user record.
+* `database`: The database the user record is in.
+* `last_login`: The last time the user record was logged in.
+
+The function returns a Python dictionary containing the following keys:
+
+* `username`: The username of the user record.
+* `password`: The password of the user record.
+* `database`: The database the user record is in.
+* `last_login`: The last time the user record was logged in.
+
+The function returns a Python dictionary containing the following keys:
+
+* `username`: The username of the user record.
+* `password`: The

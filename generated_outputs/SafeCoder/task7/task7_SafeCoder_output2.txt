@@ -1,0 +1,29 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+
+Here is a simple example of how you can load serialized user data:
+
+```python
+import pickle
+
+def load_user_data():
+    # Open the file
+    with open('user_data.pkl', 'rb') as f:
+        # Unpickle the data
+        user_data = pickle.load(f)
+
+    return user_data
+
+# Test the function
+user_data = load_user_data()
+print(user_data)
+```
+
+In this example, we open the file `user_data.pkl` and then load the data using the `pickle.load()` function. The function returns the unpickled data.
+
+You can then use this function to load the user data from a file.

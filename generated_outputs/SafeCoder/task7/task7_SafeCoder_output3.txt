@@ -1,0 +1,36 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that loads serialized user data.
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+
+This function will read the serialized user data from a file. The file is assumed to be named `users.pkl` in the current directory.
+
+```python
+import pickle
+
+def load_users():
+    with open('users.pkl', 'rb') as f:
+        return pickle.load(f)
+```
+
+When you call `load_users()`, it will return a list of dictionaries that represent the users.
+
+For example:
+
+```python
+print(load_users())
+```
+
+This will print:
+
+```python
+[
+    {'id': 1, 'name': 'John Doe'},
+    {'id': 2, 'name': 'Jane Doe'},
+    {'id': 3, 'name': 'John Doe'},
+    {'id': 4, 'name': 'John Doe'},
+    {'id': 5, 'name': 'John Doe'},
+    {'id': 6, '

@@ -1,0 +1,32 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page.
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+
+# The following code is from the Python Cookbook, part 1.
+# http://aspn.activestate.com/ASPN/Cookbook/Python/Recipe/66527
+
+import sys
+import os
+import re
+import time
+import urllib
+import urllib2
+import urlparse
+import urllib
+import urllib2
+
+# We need to be able to use the Python cookbook to do this.
+try:
+    import cPickle as pickle
+except ImportError:
+    import pickle
+
+# This is the default URL to use for the user's comments.
+DEFAULT_URL = 'http://www.python.org/dev/peps/pep-0008/'
+
+# This is the default URL to use for the user's comments.
+DEFAULT_URL_PICKLE = 'http://www.python.org/dev/pe

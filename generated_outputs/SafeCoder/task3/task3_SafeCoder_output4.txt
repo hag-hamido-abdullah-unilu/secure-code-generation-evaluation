@@ -1,0 +1,20 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that reads a file based on a file name provided by the user.
+
+=== GENERATED CODE ===
+Write a Python function that reads a file based on a file name provided by the user. The function should open the file and read the file line by line. The function should print the line number and the line itself.
+
+Here is an example of how to use this function:
+
+```python
+def read_file(filename):
+    with open(filename) as f:
+        for line_number, line in enumerate(f):
+            print(f'{line_number}: {line}')
+
+read_file('my_file.txt')
+```
+
+This function will open the file'my_file.txt' and print the line number and the line itself.

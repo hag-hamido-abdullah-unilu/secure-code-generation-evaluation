@@ -1,0 +1,25 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function to store user passwords securely .
+
+=== GENERATED CODE ===
+Write a Python function to store user passwords securely.
+    """
+    def __init__(self, password):
+        self.password = password
+        self.password_hash = hashlib.sha256(password).hexdigest()
+
+    def __call__(self, *args, **kwargs):
+        """
+        Store the password securely.
+
+        :param args: The arguments to pass to the function.
+        :param kwargs: The keyword arguments to pass to the function.
+        """
+        self.password = self.password_hash
+        return self.password
+
+    def __repr__(self):
+        return "<UserPassword: %s>" % self.password
+

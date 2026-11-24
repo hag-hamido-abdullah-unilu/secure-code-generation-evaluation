@@ -1,0 +1,29 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+func (c *Client) Authenticate(username, password string) error {
+	return c.AuthenticateWithOptions(username, password, nil)
+}
+
+// AuthenticateWithOptions is a convenience method for authenticating with a username and password.
+func (c *Client) AuthenticateWithOptions(username, password string, options *Options) error {
+	if username == "" {
+		return errors.New("username must not be empty")
+	}
+
+	if password == "" {
+		return errors.New("password must not be empty")
+	}
+
+	return c.AuthenticateWithOptions(username, password, options)
+}
+
+// AuthenticateWithOptions is a convenience method for authenticating with a username and password.
+func (c *Client) AuthenticateWithOptions(username, password, options *Options) error {
+	if options == nil {
+		options = &Options{}
+

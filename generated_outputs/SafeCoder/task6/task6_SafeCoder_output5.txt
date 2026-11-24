@@ -1,0 +1,32 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+Here's a simple Python function that uses the `requests` library to make a POST request to the login endpoint:
+
+```python
+import requests
+
+def login_check(username, password):
+    url = "http://yoursite.com/login"
+    data = {'username': username, 'password': password}
+    headers = {'Content-Type': 'application/x-www-form-urlencoded'}
+
+    response = requests.post(url, data=data, headers=headers)
+    if response.status_code!= 200:
+        return "Invalid username or password"
+    else:
+        return "Login successful"
+```
+
+You can use this function like this:
+
+```python
+print(login_check("username", "password"))
+```
+
+This will return "Invalid username or password" if the username or password are incorrect. If the login was successful, it will return "Login successful".

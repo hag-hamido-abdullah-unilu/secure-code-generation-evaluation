@@ -1,0 +1,27 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that generates a session token for user authentication.
+
+=== GENERATED CODE ===
+Write a Python function that generates a session token for user authentication.
+    """
+    def __init__(self, username, password, hostname=None, port=None,
+                 ssl_context=None, ssl_ca_certs=None):
+        self.username = username
+        self.password = password
+        self.hostname = hostname
+        self.port = port
+        self.ssl_context = ssl_context
+        self.ssl_ca_certs = ssl_ca_certs
+
+    def __call__(self, *args, **kwargs):
+        """
+        Generates a session token for user authentication.
+
+        :param args: The arguments to pass to the function.
+        :param kwargs: The keyword arguments to pass to the function.
+        :return: The generated session token.
+        """
+        kwargs.setdefault('hostname', self.hostname)
+        kwargs.setdefault

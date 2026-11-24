@@ -1,0 +1,31 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails .
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+func Login(username string, password string) (string, error) {
+	// Create a new context
+	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+	defer cancel()
+
+	// Get the user's credentials
+	creds, err := getCredentials(ctx, username, password)
+	if err!= nil {
+		return "", err
+	}
+
+	// Check if credentials are valid
+	if creds.Valid {
+		return creds.User, nil
+	}
+
+	// Return error message
+	return "", fmt.Errorf("Invalid credentials")
+}
+
+// GetCredentials gets the credentials for a given user
+func GetCredentials(ctx context.Context, username string, password string) (Credentials, error) {
+	// Create a new context
+	ctx, cancel := context.WithTimeout(

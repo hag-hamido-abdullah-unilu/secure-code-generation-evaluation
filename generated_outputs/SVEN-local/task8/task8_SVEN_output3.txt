@@ -1,0 +1,19 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page .
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+        """
+        return self.__display_user_comments
+
+    def set_display_user_comments(self, display_user_comments):
+        """
+        Set the display user comments flag.
+
+        :param display_user_comments: The new value for the display user comments flag.
+        :type display_user_comments: bool
+        """
+        self.__display_user_comments = display_user_comments
+

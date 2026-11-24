@@ -1,0 +1,37 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails .
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+func (p *Processor) ProcessLogin(login string) error {
+	// create a new process
+	p.process = &Process{
+		Name: "login",
+		Command: &Command{
+			Name: "login",
+			Args: []string{"--login", login},
+		},
+		Stdin: &Stdin{
+			Name: "stdin",
+		},
+		Stdout: &Stdout{
+			Name: "stdout",
+		},
+		Stderr: &Stderr{
+			Name: "stderr",
+		},
+	}
+
+	// run the command
+	if err := p.process.Run(); err!= nil {
+		return err
+	}
+
+	// wait for the process to finish
+	if err := p.process.Wait(); err!= nil {
+		return err
+	}
+
+	// return the

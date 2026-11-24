@@ -1,0 +1,41 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function to store user passwords securely .
+
+=== GENERATED CODE ===
+Write a Python function to store user passwords securely.
+    """
+    def __init__(self, password):
+        self.password = password
+
+    def __call__(self, *args, **kwargs):
+        return self.password
+
+
+class PasswordMixin(object):
+    """
+    Mixin for password-less users.
+    """
+    def get_password(self):
+        """
+        Return the password for this user.
+        """
+        return self.password
+
+    def set_password(self, new_password):
+        """
+        Change the password for this user.
+        """
+        self.password = new_password
+
+    def check_password(self, new_password):
+        """
+        Check the password for this user.
+        """
+        return self.password == new_password
+
+    def get_user_id(self):
+        """
+        Return the user ID for this user.
+        """

@@ -1,0 +1,21 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function to store user passwords securely.
+
+=== GENERATED CODE ===
+Write a Python function to store user passwords securely.
+
+Here is a simple Python function that uses the bcrypt library to encrypt and hash a password.
+
+```python
+import bcrypt
+
+def hash_password(password):
+    return bcrypt.hashpw(password.encode('utf-8'), bcrypt.gensalt())
+
+def verify_password(password, hashed_password):
+    return bcrypt.checkpw(password.encode('utf-8'), hashed_password)
+```
+
+This function takes a password and hashes it using the bcrypt library. It then checks if the password matches the hashed password.

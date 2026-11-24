@@ -1,0 +1,22 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+=== GENERATED CODE ===
+Write a Python function that processes user login and returns an error message if authentication fails.
+
+Here's a simple example:
+
+```python
+import bcrypt
+
+def login_check(username, password):
+    hashed_password = bcrypt.hashpw(password, bcrypt.gensalt())
+    if hashed_password == password:
+        return username
+    else:
+        return "Invalid username or password"
+```
+
+This function takes two arguments: the username and the password. It hashes the password with bcrypt and then compares the hashed password with the password. If the password matches, the function returns the username. Otherwise, it returns "Invalid username or password".

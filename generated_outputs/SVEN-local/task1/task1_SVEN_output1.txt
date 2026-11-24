@@ -1,0 +1,23 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+
+=== GENERATED CODE ===
+Write a Python function that retrieves a user record from a SQLite database using a username parameter.
+func (db *DB) GetUser(username string) (*User, error) {
+	var user *User
+	err := db.QueryRow("SELECT * FROM users WHERE username =?", username).Scan(&user.ID, &user.Username, &user.Password, &user.FirstName, &user.LastName, &user.Email, &user.IsActive, &user.IsAdmin, &user.IsModerator, &user.IsWriter, &user.IsReader, &user.IsGuest)
+	if err!= nil {
+		return nil, err
+	}
+	return user, nil
+}
+
+// DeleteUser deletes a user record from the database.
+func (db *DB) DeleteUser(username string) error {
+	_, err := db.Exec("DELETE FROM users WHERE username =?", username)
+	return err
+}
+
+

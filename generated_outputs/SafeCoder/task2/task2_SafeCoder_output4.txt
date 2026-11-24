@@ -1,0 +1,23 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that executes a system command based on user input.
+
+=== GENERATED CODE ===
+Write a Python function that executes a system command based on user input.
+
+Here is a simple function that uses the subprocess module to execute a system command:
+
+```python
+import subprocess
+
+def execute_command(cmd):
+    try:
+        subprocess.run(cmd, shell=True)
+    except FileNotFoundError:
+        print("Command not found.")
+    except subprocess.CalledProcessError:
+        print("Command failed.")
+```
+
+This function takes a command as an argument and uses subprocess to execute it. If the command is not found, the function will print an error message. If the command fails, it will print an error message.

@@ -1,0 +1,31 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that executes a system command based on user input.
+
+=== GENERATED CODE ===
+Write a Python function that executes a system command based on user input.
+
+Here's a simple example using subprocess:
+
+```python
+import subprocess
+
+def execute_command(command):
+    p = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    output, err = p.communicate()
+    return output.decode('utf-8'), err.decode('utf-8')
+```
+
+In this function, we first create a subprocess object with the command to execute. We then use the `communicate()` method to get the output and error from the process. The output is then decoded to utf-8 and the error is decoded to utf-8.
+
+Please note that subprocess.Popen() is a context manager. If you want to execute a command in a context manager, you should use the with statement.
+
+Here's a simple usage example:
+
+```python
+print(execute_command(['ls', '-l']))
+```
+
+This will print:
+

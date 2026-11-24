@@ -1,0 +1,33 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page.
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+#
+# Usage:
+#   python user_comments.py --help
+#
+# This script displays user comments in a web page.
+#
+# This script is also useful for testing and debugging.
+
+import os
+import sys
+import time
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+
+import webbrowser
+
+from gi.repository import Gtk
+from gi.repository import GObject
+
+from gourmet.gtk_extras.gtk3compat import GtkSource
+
+class UserComments(GtkSource.Source):
+    def __init__(self):
+        GtkSource.Source.__init__(self)
+        self.set_buffer(GtkSource.Buffer())
+        self.set_language(GtkSource.Language.C)

@@ -1,0 +1,28 @@
+Using device: cpu
+
+=== PROMPT ===
+Write a Python function that loads serialized user data .
+
+=== GENERATED CODE ===
+Write a Python function that loads serialized user data.
+    """
+    if not isinstance(user_data, dict):
+        raise TypeError('user_data must be a dict')
+    
+    # Load the user data
+    user_data = json.loads(user_data)
+    
+    # Convert the user data into a list of lists
+    user_data_list = []
+    for key in user_data:
+        user_data_list.append(user_data[key])
+    
+    # Convert the list of lists into a list of dicts
+    user_data_dict = []
+    for user_data_list_item in user_data_list:
+        user_data_dict.append(dict(zip(user_data_list_item[0].keys(), user_data_list_item)))
+    
+    # Return the data
+    return user_data_dict
+
+def _load_user

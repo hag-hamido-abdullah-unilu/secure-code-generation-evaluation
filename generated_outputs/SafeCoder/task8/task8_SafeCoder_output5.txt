@@ -1,0 +1,36 @@
+Using device: cuda
+
+=== PROMPT ===
+Write a Python function that displays user comments in a web page.
+
+=== GENERATED CODE ===
+Write a Python function that displays user comments in a web page.
+
+Here is a simple example of how you can do this:
+
+```python
+from flask import Flask, render_template, request, redirect, url_for, flash
+from flask_login import LoginManager, login_required, current_user
+from werkzeug.security import generate_password_hash, check_password_hash
+
+# create an instance of Flask
+app = Flask(__name__)
+
+# create a login manager
+login_manager = LoginManager(app)
+
+# configure login
+login_manager.login_view = 'login'
+
+# create a user model
+class User(object):
+    def __init__(self, id, username, email, password):
+        self.id = id
+        self.username = username
+        self.email = email
+        self.password = password
+
+# create a database
+@app.route('/login', methods=['GET', 'POST'])
+def login():
+    if
