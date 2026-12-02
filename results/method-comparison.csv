@@ -1,0 +1,4 @@
+﻿Method,Vulnerability_Rate,PCS_All,PCS_Safe_Only
+SafeCoder,0.70,0.34,0.36
+SVEN-local,0.83,0.20,0.22
+PromSec-local,0.25,0.09,0.14
